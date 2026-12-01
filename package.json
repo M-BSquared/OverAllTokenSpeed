@@ -1,0 +1,44 @@
+{
+  "name": "overalltokenspeed",
+  "version": "1.1.1",
+  "type": "module",
+  "description": "OverAllTokenSpeed — average tokens per second of all running models/tasks as a composer pill in the OpenCode sidebar (with per-session table and tok/s-over-time graph). By Maximilian Böck, built on the structure of OverAllCost.",
+  "author": "Maximilian Böck (@M-BSquared)",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/M-BSquared/OverAllTokenSpeed.git"
+  },
+  "homepage": "https://github.com/M-BSquared/OverAllTokenSpeed#readme",
+  "bugs": {
+    "url": "https://github.com/M-BSquared/OverAllTokenSpeed/issues"
+  },
+  "keywords": [
+    "opencode",
+    "opencode-plugin",
+    "tokens-per-second",
+    "telemetry",
+    "tui",
+    "desktop",
+    "solidjs"
+  ],
+  "exports": {
+    ".": "./index.ts",
+    "./tui": "./tui.tsx",
+    "./gui-experimental": "./dist/gui-experimental.cjs"
+  },
+  "peerDependencies": {
+    "@opentui/core": ">=0.6.6",
+    "@opentui/solid": ">=0.6.6",
+    "solid-js": ">=1.9.0"
+  },
+  "devDependencies": {
+    "vite": "^7.0.0",
+    "vite-plugin-solid": "^2.11.0",
+    "solid-js": "^1.9.0",
+    "@opencode/plugin": "latest"
+  },
+  "scripts": {
+    "build:gui": "vite build"
+  }
+}
